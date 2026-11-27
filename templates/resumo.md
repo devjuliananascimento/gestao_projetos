@@ -12,12 +12,12 @@
 
 ## Pontos principais
 
-- 
+-
 
 ## Aplicação prática
 
-- 
+-
 
 ## Referências
 
-- 
+-

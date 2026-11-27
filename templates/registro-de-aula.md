@@ -8,7 +8,7 @@
 
 ## Objetivos da aula
 
-- 
+-
 
 ## Anotações
 
@@ -16,8 +16,8 @@
 
 ## Conceitos-chave
 
-- 
+-
 
 ## Dúvidas e próximos passos
 
-- 
+-
